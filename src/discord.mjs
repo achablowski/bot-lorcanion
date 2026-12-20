@@ -46,6 +46,11 @@ export function creerDiscord(token, config) {
         allowed_mentions: { parse: [], roles: role ? [role] : [] },
       });
     },
+    lireMessages: (salon, avant) =>
+      appel("GET", `/channels/${salon}/messages?limit=100${avant ? `&before=${avant}` : ""}`),
+    supprimerMessage: (salon, id) => appel("DELETE", `/channels/${salon}/messages/${id}`),
+    moi: () => appel("GET", "/users/@me"),
+    supprimerEvenement: (id) => appel("DELETE", `/guilds/${serveur}/scheduled-events/${id}`),
     evenements: () => appel("GET", `/guilds/${serveur}/scheduled-events`),
     creerEvenement: (t) => appel("POST", `/guilds/${serveur}/scheduled-events`, corpsEvenement(t)),
     modifierEvenement: (id, t) => appel("PATCH", `/guilds/${serveur}/scheduled-events/${id}`, corpsEvenement(t)),

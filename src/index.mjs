@@ -2,6 +2,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import config from "../config.mjs";
 import { creerDiscord } from "./discord.mjs";
 import { agenda } from "./ics.mjs";
+import { nettoyer } from "./nettoyage.mjs";
 import { estAnnule, tournoisAVenir } from "./playhub.mjs";
 import { traiterTournois } from "./tournois.mjs";
 import { nouvellesVideos } from "./youtube.mjs";
@@ -9,6 +10,7 @@ import { nouvellesVideos } from "./youtube.mjs";
 const ETAT = new URL("../donnees/etat.json", import.meta.url);
 const AGENDA = new URL("../donnees/lorcana.ics", import.meta.url);
 const essai = process.argv.includes("--essai");
+const nettoyage = process.argv.includes("--nettoyage");
 const { DISCORD_TOKEN, YOUTUBE_API_KEY } = process.env;
 const erreurs = [];
 
@@ -39,6 +41,7 @@ if (essai) {
     const etat = JSON.parse(await readFile(ETAT, "utf8"));
     const discord = creerDiscord(DISCORD_TOKEN, config);
     try {
+      if (nettoyage) await nettoyer(discord, config, etat);
       if (config.youtube.chaines.length && !YOUTUBE_API_KEY) erreurs.push("Secret YOUTUBE_API_KEY absent");
       else {
         erreurs.push(
