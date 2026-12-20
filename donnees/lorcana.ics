@@ -1,0 +1,458 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//bot-lorcanion//FR
+METHOD:PUBLISH
+X-WR-CALNAME:Tournois Lorcana
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:rph-1326981@bot-lorcanion
+DTSTAMP:20261223T183000Z
+DTSTART:20261223T183000Z
+DTEND:20261223T220000Z
+SUMMARY:LORCANA - Free Play de Mandelieu
+LOCATION:Le Petit Joueur Mandelieu\, 225 Av. de Saint-Exupéry\, 06210 MA
+ NDELIEU-LA-NAPOULE\, FRANCE
+DESCRIPTION:Format : Core Constructed\nPlaces : 8\nDistance : 14 km\nhttp
+ s://tcg.ravensburgerplay.com/events/1326981
+URL:https://tcg.ravensburgerplay.com/events/1326981
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1236512@bot-lorcanion
+DTSTAMP:20261225T180000Z
+DTSTART:20261225T180000Z
+DTEND:20261225T220000Z
+SUMMARY:Lorcana Weekly Play @ TCG Sphere
+LOCATION:TCG Sphere\, 2 Rte de Nice\, 06650 OPIO\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 12\n
+ Distance : 15 km\nhttps://tcg.ravensburgerplay.com/events/1236512
+URL:https://tcg.ravensburgerplay.com/events/1236512
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-931944@bot-lorcanion
+DTSTAMP:20261226T090000Z
+DTSTART:20261226T090000Z
+DTEND:20261226T140000Z
+SUMMARY:Saturday Morning Weekly Play (Constructed)
+LOCATION:JSST Jeux\, 8 Rue d'Alger\, 06000 NICE\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 24\n
+ Distance : 18 km\nhttps://tcg.ravensburgerplay.com/events/931944
+URL:https://tcg.ravensburgerplay.com/events/931944
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1326983@bot-lorcanion
+DTSTAMP:20270102T183000Z
+DTSTART:20270102T183000Z
+DTEND:20270102T223000Z
+SUMMARY:LORCANA - Tournoi construit
+LOCATION:Le Petit Joueur Mandelieu\, 225 Av. de Saint-Exupéry\, 06210 MA
+ NDELIEU-LA-NAPOULE\, FRANCE
+DESCRIPTION:Format : Core Constructed\nPlaces : 16\nDistance : 14 km\nhtt
+ ps://tcg.ravensburgerplay.com/events/1326983
+URL:https://tcg.ravensburgerplay.com/events/1326983
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1300501@bot-lorcanion
+DTSTAMP:20270108T150000Z
+DTSTART:20270108T150000Z
+DTEND:20270108T230000Z
+SUMMARY:Friday Afternoon Hyperia City Set Championship
+LOCATION:Oniric cie\, Route Nationale 7\, 83480 PUGET SUR ARGENS\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 20 EUR\nPlaces : 16\
+ nDistance : 38 km\nhttps://tcg.ravensburgerplay.com/events/1300501
+URL:https://tcg.ravensburgerplay.com/events/1300501
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1321607@bot-lorcanion
+DTSTAMP:20270108T183000Z
+DTSTART:20270108T183000Z
+DTEND:20270108T220000Z
+SUMMARY:Soirée Libre Lorcana - GoRetroGaming
+LOCATION:GoRetroGaming\, 2793 Chemin de Saint-Claude\, 06600 ANTIBES\, FR
+ ANCE
+DESCRIPTION:Format : Core Constructed\nPlaces : 16\nDistance : 4 km\nhttp
+ s://tcg.ravensburgerplay.com/events/1321607
+URL:https://tcg.ravensburgerplay.com/events/1321607
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1262783@bot-lorcanion
+DTSTAMP:20270108T193000Z
+DTSTART:20270108T193000Z
+DTEND:20270109T033000Z
+SUMMARY:Hyperia City Set Championship
+LOCATION:OnGame Imperia\, Via Nazionale\, 25\, 18100 Imperia IM\, Italy
+DESCRIPTION:Format : Core Constructed\nInscription : 15 EUR\nPlaces : 15\
+ nDistance : 81 km\nhttps://tcg.ravensburgerplay.com/events/1262783
+URL:https://tcg.ravensburgerplay.com/events/1262783
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1265452@bot-lorcanion
+DTSTAMP:20270109T150000Z
+DTSTART:20270109T150000Z
+DTEND:20270110T050000Z
+SUMMARY:Coliseum Card Company CCQ
+LOCATION:Coliseum Card Company\, 3116 N Arnoult Rd\, METAIRIE\, LA 70002\
+ , UNITED STATES
+DESCRIPTION:Format : Core Constructed\nInscription : 35 USD\nPlaces : 128
+ \nDistance : 8297 km\nhttps://tcg.ravensburgerplay.com/events/1265452
+URL:https://tcg.ravensburgerplay.com/events/1265452
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1272756@bot-lorcanion
+DTSTAMP:20270110T090000Z
+DTSTART:20270110T090000Z
+DTEND:20270110T170047Z
+SUMMARY:Championnat De Set Lorcana Hyperia City - GoRetroGaming
+LOCATION:GoRetroGaming\, 2793 Chemin de Saint-Claude\, 06600 ANTIBES\, FR
+ ANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 10 EUR\nPlaces : 32\
+ nDistance : 4 km\nhttps://tcg.ravensburgerplay.com/events/1272756
+URL:https://tcg.ravensburgerplay.com/events/1272756
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1321626@bot-lorcanion
+DTSTAMP:20270115T183000Z
+DTSTART:20270115T183000Z
+DTEND:20270115T223000Z
+SUMMARY:Tournoi Chapitre 14 Hyperia City - GoRetroGaming
+LOCATION:GoRetroGaming\, 2793 Chemin de Saint-Claude\, 06600 ANTIBES\, FR
+ ANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 16\n
+ Distance : 4 km\nhttps://tcg.ravensburgerplay.com/events/1321626
+URL:https://tcg.ravensburgerplay.com/events/1321626
+END:VEVENT
+BEGIN:VEVENT
+UID:manuel-ccq-wakefield-2027@bot-lorcanion
+DTSTAMP:20270116T080000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:CCQ Wakefield
+LOCATION:Wakefield
+DESCRIPTION:https://lrevents.uk/pages/ccq-wakefield-2027
+URL:https://lrevents.uk/pages/ccq-wakefield-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1321422@bot-lorcanion
+DTSTAMP:20270116T091500Z
+DTSTART:20270116T091500Z
+DTEND:20270116T171500Z
+SUMMARY:Saturday Morning Hyperia City Set Championship
+LOCATION:JSST Jeux\, 8 Rue d'Alger\, 06000 NICE\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 15 EUR\nPlaces : 16\
+ nDistance : 18 km\nhttps://tcg.ravensburgerplay.com/events/1321422
+URL:https://tcg.ravensburgerplay.com/events/1321422
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1323466@bot-lorcanion
+DTSTAMP:20270116T193000Z
+DTSTART:20270116T193000Z
+DTEND:20270117T093000Z
+SUMMARY:Disney Lorcana TCG - CCQ - Berlin
+LOCATION:FUNtainment Berlin\, Frankfurter Allee 96\, 10247 Berlin-Bezirk 
+ Friedrichshain-Kreuzberg\, Germany
+DESCRIPTION:Format : Core Constructed\nInscription : 50 EUR\nPlaces : 128
+ \nDistance : 1099 km\nhttps://tcg.ravensburgerplay.com/events/1323466
+URL:https://tcg.ravensburgerplay.com/events/1323466
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1285024@bot-lorcanion
+DTSTAMP:20270117T090000Z
+DTSTART:20270117T090000Z
+DTEND:20270117T190000Z
+SUMMARY:Championnat de set Hyperia city
+LOCATION:Elyoh bar\, 8 Place de la Foux\, 06130 GRASSE\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 25 EUR\nPlaces : 17\
+ nDistance : 19 km\nhttps://tcg.ravensburgerplay.com/events/1285024
+URL:https://tcg.ravensburgerplay.com/events/1285024
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1225013@bot-lorcanion
+DTSTAMP:20270117T210000Z
+DTSTART:20270117T210000Z
+DTEND:20270118T070000Z
+SUMMARY:Dimanche 17/01/2027 Hyperia City Set Championship
+LOCATION:Yakajouer\, 62 Rue de la République\, 83170 BRIGNOLES\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 25 EUR\nPlaces : 24\
+ nDistance : 88 km\nhttps://tcg.ravensburgerplay.com/events/1225013
+URL:https://tcg.ravensburgerplay.com/events/1225013
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1321621@bot-lorcanion
+DTSTAMP:20270122T183000Z
+DTSTART:20270122T183000Z
+DTEND:20270122T220000Z
+SUMMARY:Soirée Libre Lorcana
+LOCATION:GoRetroGaming\, 2793 Chemin de Saint-Claude\, 06600 ANTIBES\, FR
+ ANCE
+DESCRIPTION:Format : Core Constructed\nPlaces : 16\nDistance : 4 km\nhttp
+ s://tcg.ravensburgerplay.com/events/1321621
+URL:https://tcg.ravensburgerplay.com/events/1321621
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1015508@bot-lorcanion
+DTSTAMP:20270123T093000Z
+DTSTART:20270123T093000Z
+DTEND:20270123T213000Z
+SUMMARY:CCQ
+LOCATION:La Competència\, 47-61 Carrer dels Marquesos de Barberà\, Loca
+ l 6\, 08210 BARBERÀ DEL VALLÈS B\, SPAIN
+DESCRIPTION:Format : Core Constructed\nPlaces : 64\nDistance : 470 km\nht
+ tps://tcg.ravensburgerplay.com/events/1015508
+URL:https://tcg.ravensburgerplay.com/events/1015508
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1321627@bot-lorcanion
+DTSTAMP:20270129T183000Z
+DTSTART:20270129T183000Z
+DTEND:20270129T223000Z
+SUMMARY:Tournoi Chapitre 14 Hyperia City - GoRetroGaming
+LOCATION:GoRetroGaming\, 2793 Chemin de Saint-Claude\, 06600 ANTIBES\, FR
+ ANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 16\n
+ Distance : 4 km\nhttps://tcg.ravensburgerplay.com/events/1321627
+URL:https://tcg.ravensburgerplay.com/events/1321627
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1319135@bot-lorcanion
+DTSTAMP:20270205T170000Z
+DTSTART:20270205T170000Z
+DTEND:20270205T220055Z
+SUMMARY:Avant Première Disney Lorcana Set 15 Entrez en EncreSombre - GoR
+ etroGaming
+LOCATION:GoRetroGaming\, 2793 Chemin de Saint-Claude\, 06600 ANTIBES\, FR
+ ANCE
+DESCRIPTION:Format : Sealed\nInscription : 38 EUR\nPlaces : 24\nDistance 
+ : 4 km\nhttps://tcg.ravensburgerplay.com/events/1319135
+URL:https://tcg.ravensburgerplay.com/events/1319135
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1302355@bot-lorcanion
+DTSTAMP:20270205T190000Z
+DTSTART:20270205T190000Z
+DTEND:20270205T230000Z
+SUMMARY:Friday Evening Into the Inkdark Prerelease (Sealed)
+LOCATION:OnGame Imperia\, Via Nazionale\, 25\, 18100 Imperia IM\, Italy
+DESCRIPTION:Format : Sealed\nInscription : 40 EUR\nPlaces : 15\nDistance 
+ : 81 km\nhttps://tcg.ravensburgerplay.com/events/1302355
+URL:https://tcg.ravensburgerplay.com/events/1302355
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1321453@bot-lorcanion
+DTSTAMP:20270205T190000Z
+DTSTART:20270205T190000Z
+DTEND:20270205T230000Z
+SUMMARY:Friday Evening Into the Inkdark Prerelease (Sealed)
+LOCATION:JSST Jeux\, 8 Rue d'Alger\, 06000 NICE\, FRANCE
+DESCRIPTION:Format : Sealed\nInscription : 40 EUR\nPlaces : 16\nDistance 
+ : 18 km\nhttps://tcg.ravensburgerplay.com/events/1321453
+URL:https://tcg.ravensburgerplay.com/events/1321453
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1321487@bot-lorcanion
+DTSTAMP:20270206T090000Z
+DTSTART:20270206T090000Z
+DTEND:20270206T123000Z
+SUMMARY:Saturday Morning Into the Inkdark Prerelease (Pack Rush)
+LOCATION:JSST Jeux\, 8 Rue d'Alger\, 06000 NICE\, FRANCE
+DESCRIPTION:Format : Pack Rush\nInscription : 8 EUR\nPlaces : 8\nDistance
+  : 18 km\nhttps://tcg.ravensburgerplay.com/events/1321487
+URL:https://tcg.ravensburgerplay.com/events/1321487
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1296179@bot-lorcanion
+DTSTAMP:20270206T130000Z
+DTSTART:20270206T130000Z
+DTEND:20270206T170000Z
+SUMMARY:Samedi après midi 14h AP S15 EncreSombre
+LOCATION:Yakajouer\, 62 Rue de la République\, 83170 BRIGNOLES\, FRANCE
+DESCRIPTION:Format : Sealed\nInscription : 38 EUR\nPlaces : 12\nDistance 
+ : 88 km\nhttps://tcg.ravensburgerplay.com/events/1296179
+URL:https://tcg.ravensburgerplay.com/events/1296179
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1321488@bot-lorcanion
+DTSTAMP:20270206T133000Z
+DTSTART:20270206T133000Z
+DTEND:20270206T163000Z
+SUMMARY:Saturday Afternoon Into the Inkdark Prerelease (Sealed)
+LOCATION:JSST Jeux\, 8 Rue d'Alger\, 06000 NICE\, FRANCE
+DESCRIPTION:Format : Sealed\nInscription : 40 EUR\nPlaces : 8\nDistance :
+  18 km\nhttps://tcg.ravensburgerplay.com/events/1321488
+URL:https://tcg.ravensburgerplay.com/events/1321488
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1319144@bot-lorcanion
+DTSTAMP:20270212T180000Z
+DTSTART:20270212T180000Z
+DTEND:20270212T190021Z
+SUMMARY:Pack Rush 1 Chapitre 15 Entrez en EncreSombre - GoRetroGaming
+LOCATION:GoRetroGaming\, 2793 Chemin de Saint-Claude\, 06600 ANTIBES\, FR
+ ANCE
+DESCRIPTION:Format : Pack Rush\nInscription : 13 EUR\nPlaces : 4\nDistanc
+ e : 4 km\nhttps://tcg.ravensburgerplay.com/events/1319144
+URL:https://tcg.ravensburgerplay.com/events/1319144
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1319139@bot-lorcanion
+DTSTAMP:20270212T183000Z
+DTSTART:20270212T183000Z
+DTEND:20270212T193039Z
+SUMMARY:Pack Rush 2 Chapitre 15 Entrez en EncreSombre - GoRetroGaming
+LOCATION:GoRetroGaming\, 2793 Chemin de Saint-Claude\, 06600 ANTIBES\, FR
+ ANCE
+DESCRIPTION:Format : Pack Rush\nInscription : 13 EUR\nPlaces : 4\nDistanc
+ e : 4 km\nhttps://tcg.ravensburgerplay.com/events/1319139
+URL:https://tcg.ravensburgerplay.com/events/1319139
+END:VEVENT
+BEGIN:VEVENT
+UID:manuel-dlc-milwaukee-2027@bot-lorcanion
+DTSTAMP:20270219T080000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:DLC Milwaukee
+LOCATION:Milwaukee
+DESCRIPTION:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+URL:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1321519@bot-lorcanion
+DTSTAMP:20270220T091500Z
+DTSTART:20270220T091500Z
+DTEND:20270220T121500Z
+SUMMARY:Saturday Morning Weekly Play (Constructed)
+LOCATION:JSST Jeux\, 8 Rue d'Alger\, 06000 NICE\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 8\nD
+ istance : 18 km\nhttps://tcg.ravensburgerplay.com/events/1321519
+URL:https://tcg.ravensburgerplay.com/events/1321519
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1257868@bot-lorcanion
+DTSTAMP:20270227T010000Z
+DTSTART:20270227T010000Z
+DTEND:20270227T210000Z
+SUMMARY:Disney Lorcana TCG Challenge Singapore 2027 - Main Event
+LOCATION:Saka Saka\, 1 Expo Dr\, Singapore 486150
+DESCRIPTION:Format : Core Constructed\nPlaces : 1024\nDistance : 10455 km
+ \nhttps://tcg.ravensburgerplay.com/events/1257868
+URL:https://tcg.ravensburgerplay.com/events/1257868
+END:VEVENT
+BEGIN:VEVENT
+UID:manuel-dlc-turin-2027@bot-lorcanion
+DTSTAMP:20270305T080000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:DLC Turin
+LOCATION:Turin
+DESCRIPTION:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+URL:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-979982@bot-lorcanion
+DTSTAMP:20270313T160000Z
+DTSTART:20270313T160000Z
+DTEND:20270314T052000Z
+SUMMARY:Wichita GEEKSPHERE $5k CCQ
+LOCATION:Geeksphere\, 4900 N Woodlawn Blvd\, Bel Aire\, KS 67220\, USA
+DESCRIPTION:Format : Core Constructed\nInscription : 75 USD\nPlaces : 224
+ \nDistance : 8200 km\nhttps://tcg.ravensburgerplay.com/events/979982
+URL:https://tcg.ravensburgerplay.com/events/979982
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-992846@bot-lorcanion
+DTSTAMP:20270320T080000Z
+DTSTART:20270320T080000Z
+DTEND:20270321T190020Z
+SUMMARY:Disney Lorcana: Season of Villainy - Challenge Championship Quali
+ fier CCQ - Core
+LOCATION:DuBischDra - Board Game Café\, Kalkbreitestrasse\, Zürich\, Sw
+ itzerland
+DESCRIPTION:Format : Core Constructed\nInscription : 80 CHF\nPlaces : 128
+ \nDistance : 436 km\nhttps://tcg.ravensburgerplay.com/events/992846
+URL:https://tcg.ravensburgerplay.com/events/992846
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1293504@bot-lorcanion
+DTSTAMP:20270320T083000Z
+DTSTART:20270320T083000Z
+DTEND:20270320T231000Z
+SUMMARY:InkFest | 1st Edition - CCQ
+LOCATION:Sod Games Bois-de-Villers\, Rue du Charniat 32\, 6042 Charleroi\
+ , Belgium
+DESCRIPTION:Format : Core Constructed\nInscription : 45 EUR\nPlaces : 208
+ \nDistance : 788 km\nhttps://tcg.ravensburgerplay.com/events/1293504
+URL:https://tcg.ravensburgerplay.com/events/1293504
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-993539@bot-lorcanion
+DTSTAMP:20270404T063000Z
+DTSTART:20270404T063000Z
+DTEND:20270404T223000Z
+SUMMARY:Glimmer Showdown - Season of Villainy - CCQ
+LOCATION:Games & Greetings\, Markt 6\, 5531 BA Bladel\, Netherlands
+DESCRIPTION:Format : Core Constructed\nInscription : 40 EUR\nPlaces : 164
+ \nDistance : 878 km\nhttps://tcg.ravensburgerplay.com/events/993539
+URL:https://tcg.ravensburgerplay.com/events/993539
+END:VEVENT
+BEGIN:VEVENT
+UID:manuel-dlc-las-vegas-2027@bot-lorcanion
+DTSTAMP:20270409T080000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:DLC Las Vegas
+LOCATION:Las Vegas
+DESCRIPTION:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+URL:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+END:VEVENT
+BEGIN:VEVENT
+UID:manuel-dlc-lyon-2027@bot-lorcanion
+DTSTAMP:20270507T080000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270510
+SUMMARY:DLC Lyon
+LOCATION:Lyon
+DESCRIPTION:https://www.fanfinity.gg/event/disney-lorcana-challenge-26-27
+ -season-of-villainy-lyon/
+URL:https://www.fanfinity.gg/event/disney-lorcana-challenge-26-27-season-
+ of-villainy-lyon/
+END:VEVENT
+BEGIN:VEVENT
+UID:manuel-dlc-utrecht-2027@bot-lorcanion
+DTSTAMP:20270528T080000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+SUMMARY:DLC Utrecht
+LOCATION:Utrecht
+DESCRIPTION:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+URL:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+END:VEVENT
+BEGIN:VEVENT
+UID:manuel-dlc-portland-2027@bot-lorcanion
+DTSTAMP:20270618T080000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+SUMMARY:DLC Portland
+LOCATION:Portland
+DESCRIPTION:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+URL:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+END:VEVENT
+BEGIN:VEVENT
+UID:manuel-dlc-toronto-2027@bot-lorcanion
+DTSTAMP:20270716T080000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270719
+SUMMARY:DLC Toronto
+LOCATION:Toronto
+DESCRIPTION:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+URL:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+END:VEVENT
+BEGIN:VEVENT
+UID:manuel-dlc-dusseldorf-2027@bot-lorcanion
+DTSTAMP:20270723T080000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270726
+SUMMARY:DLC Düsseldorf
+LOCATION:Düsseldorf
+DESCRIPTION:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+URL:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
+END:VEVENT
+END:VCALENDAR

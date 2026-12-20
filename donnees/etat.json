@@ -162,5 +162,356 @@
    ],
    "depuis": "2026-12-20T18:21:35.914Z"
   }
+ },
+ "tournois": {
+  "rph-1326981": {
+   "nom": "LORCANA - Free Play de Mandelieu",
+   "type": "LOCAL",
+   "debut": "2026-12-23T18:30:00.000Z",
+   "fin": "2026-12-23T22:00:00.000Z",
+   "lieu": "Le Petit Joueur Mandelieu, 225 Av. de Saint-Exupéry, 06210 MANDELIEU-LA-NAPOULE, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1326981",
+   "evenement": "1584303373941870723"
+  },
+  "rph-1236512": {
+   "nom": "Lorcana Weekly Play @ TCG Sphere",
+   "type": "LOCAL",
+   "debut": "2026-12-25T18:00:00.000Z",
+   "fin": "2026-12-25T22:00:00.000Z",
+   "lieu": "TCG Sphere, 2 Rte de Nice, 06650 OPIO, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1236512",
+   "evenement": "1584303424378380389"
+  },
+  "rph-931944": {
+   "nom": "Saturday Morning Weekly Play (Constructed)",
+   "type": "LOCAL",
+   "debut": "2026-12-26T09:00:00.000Z",
+   "fin": "2026-12-26T14:00:00.000Z",
+   "lieu": "JSST Jeux, 8 Rue d'Alger, 06000 NICE, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/931944",
+   "evenement": "1584303474701762640"
+  },
+  "rph-1326983": {
+   "nom": "LORCANA - Tournoi construit",
+   "type": "LOCAL",
+   "debut": "2027-01-02T18:30:00.000Z",
+   "fin": "2027-01-02T22:30:00.000Z",
+   "lieu": "Le Petit Joueur Mandelieu, 225 Av. de Saint-Exupéry, 06210 MANDELIEU-LA-NAPOULE, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1326983",
+   "evenement": "1584303524941005014"
+  },
+  "rph-1300501": {
+   "nom": "Friday Afternoon Hyperia City Set Championship",
+   "type": "LOCAL",
+   "debut": "2027-01-08T15:00:00.000Z",
+   "fin": "2027-01-08T23:00:00.000Z",
+   "lieu": "Oniric cie, Route Nationale 7, 83480 PUGET SUR ARGENS, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1300501",
+   "evenement": "1584303575453016134"
+  },
+  "rph-1321607": {
+   "nom": "Soirée Libre Lorcana - GoRetroGaming",
+   "type": "LOCAL",
+   "debut": "2027-01-08T18:30:00.000Z",
+   "fin": "2027-01-08T22:00:00.000Z",
+   "lieu": "GoRetroGaming, 2793 Chemin de Saint-Claude, 06600 ANTIBES, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1321607",
+   "evenement": "1584303625688186931"
+  },
+  "rph-1262783": {
+   "nom": "Hyperia City Set Championship",
+   "type": "LOCAL",
+   "debut": "2027-01-08T19:30:00.000Z",
+   "fin": "2027-01-09T03:30:00.000Z",
+   "lieu": "OnGame Imperia, Via Nazionale, 25, 18100 Imperia IM, Italy",
+   "url": "https://tcg.ravensburgerplay.com/events/1262783",
+   "evenement": "1584303675898077217"
+  },
+  "rph-1265452": {
+   "nom": "Coliseum Card Company CCQ",
+   "type": "CCQ",
+   "debut": "2027-01-09T15:00:00.000Z",
+   "fin": "2027-01-10T05:00:00.000Z",
+   "lieu": "Coliseum Card Company, 3116 N Arnoult Rd, METAIRIE, LA 70002, UNITED STATES",
+   "url": "https://tcg.ravensburgerplay.com/events/1265452",
+   "evenement": "1584302718267433081"
+  },
+  "rph-1272756": {
+   "nom": "Championnat De Set Lorcana Hyperia City - GoRetroGaming",
+   "type": "LOCAL",
+   "debut": "2027-01-10T09:00:00.000Z",
+   "fin": "2027-01-10T17:00:47.000Z",
+   "lieu": "GoRetroGaming, 2793 Chemin de Saint-Claude, 06600 ANTIBES, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1272756",
+   "evenement": "1584303726288568401"
+  },
+  "rph-1321626": {
+   "nom": "Tournoi Chapitre 14 Hyperia City - GoRetroGaming",
+   "type": "LOCAL",
+   "debut": "2027-01-15T18:30:00.000Z",
+   "fin": "2027-01-15T22:30:00.000Z",
+   "lieu": "GoRetroGaming, 2793 Chemin de Saint-Claude, 06600 ANTIBES, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1321626",
+   "evenement": "1584303776716685426"
+  },
+  "manuel-ccq-wakefield-2027": {
+   "nom": "CCQ Wakefield",
+   "type": "CCQ",
+   "debut": "2027-01-16T08:00:00.000Z",
+   "fin": "2027-01-17T18:00:00.000Z",
+   "lieu": "Wakefield",
+   "url": "https://lrevents.uk/pages/ccq-wakefield-2027",
+   "evenement": "1584302721756831864"
+  },
+  "rph-1321422": {
+   "nom": "Saturday Morning Hyperia City Set Championship",
+   "type": "LOCAL",
+   "debut": "2027-01-16T09:15:00.000Z",
+   "fin": "2027-01-16T17:15:00.000Z",
+   "lieu": "JSST Jeux, 8 Rue d'Alger, 06000 NICE, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1321422",
+   "evenement": "1584303826951995575"
+  },
+  "rph-1323466": {
+   "nom": "Disney Lorcana TCG - CCQ - Berlin",
+   "type": "CCQ",
+   "debut": "2027-01-16T19:30:00.000Z",
+   "fin": "2027-01-17T09:30:00.000Z",
+   "lieu": "FUNtainment Berlin, Frankfurter Allee 96, 10247 Berlin-Bezirk Friedrichshain-Kreuzberg, Germany",
+   "url": "https://tcg.ravensburgerplay.com/events/1323466",
+   "evenement": "1584302725217263818"
+  },
+  "rph-1285024": {
+   "nom": "Championnat de set Hyperia city",
+   "type": "LOCAL",
+   "debut": "2027-01-17T09:00:00.000Z",
+   "fin": "2027-01-17T19:00:00.000Z",
+   "lieu": "Elyoh bar, 8 Place de la Foux, 06130 GRASSE, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1285024",
+   "evenement": "1584303877564534834"
+  },
+  "rph-1225013": {
+   "nom": "Dimanche 17/01/2027 Hyperia City Set Championship",
+   "type": "LOCAL",
+   "debut": "2027-01-17T21:00:00.000Z",
+   "fin": "2027-01-18T07:00:00.000Z",
+   "lieu": "Yakajouer, 62 Rue de la République, 83170 BRIGNOLES, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1225013",
+   "evenement": "1584303927736934593"
+  },
+  "rph-1321621": {
+   "nom": "Soirée Libre Lorcana",
+   "type": "LOCAL",
+   "debut": "2027-01-22T18:30:00.000Z",
+   "fin": "2027-01-22T22:00:00.000Z",
+   "lieu": "GoRetroGaming, 2793 Chemin de Saint-Claude, 06600 ANTIBES, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1321621"
+  },
+  "rph-1015508": {
+   "nom": "CCQ",
+   "type": "CCQ",
+   "debut": "2027-01-23T09:30:00.000Z",
+   "fin": "2027-01-23T21:30:00.000Z",
+   "lieu": "La Competència, 47-61 Carrer dels Marquesos de Barberà, Local 6, 08210 BARBERÀ DEL VALLÈS B, SPAIN",
+   "url": "https://tcg.ravensburgerplay.com/events/1015508",
+   "evenement": "1584302730468663449"
+  },
+  "rph-1321627": {
+   "nom": "Tournoi Chapitre 14 Hyperia City - GoRetroGaming",
+   "type": "LOCAL",
+   "debut": "2027-01-29T18:30:00.000Z",
+   "fin": "2027-01-29T22:30:00.000Z",
+   "lieu": "GoRetroGaming, 2793 Chemin de Saint-Claude, 06600 ANTIBES, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1321627"
+  },
+  "rph-1319135": {
+   "nom": "Avant Première Disney Lorcana Set 15 Entrez en EncreSombre - GoRetroGaming",
+   "type": "LOCAL",
+   "debut": "2027-02-05T17:00:00.000Z",
+   "fin": "2027-02-05T22:00:55.000Z",
+   "lieu": "GoRetroGaming, 2793 Chemin de Saint-Claude, 06600 ANTIBES, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1319135"
+  },
+  "rph-1302355": {
+   "nom": "Friday Evening Into the Inkdark Prerelease (Sealed)",
+   "type": "LOCAL",
+   "debut": "2027-02-05T19:00:00.000Z",
+   "fin": "2027-02-05T23:00:00.000Z",
+   "lieu": "OnGame Imperia, Via Nazionale, 25, 18100 Imperia IM, Italy",
+   "url": "https://tcg.ravensburgerplay.com/events/1302355"
+  },
+  "rph-1321453": {
+   "nom": "Friday Evening Into the Inkdark Prerelease (Sealed)",
+   "type": "LOCAL",
+   "debut": "2027-02-05T19:00:00.000Z",
+   "fin": "2027-02-05T23:00:00.000Z",
+   "lieu": "JSST Jeux, 8 Rue d'Alger, 06000 NICE, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1321453"
+  },
+  "rph-1321487": {
+   "nom": "Saturday Morning Into the Inkdark Prerelease (Pack Rush)",
+   "type": "LOCAL",
+   "debut": "2027-02-06T09:00:00.000Z",
+   "fin": "2027-02-06T12:30:00.000Z",
+   "lieu": "JSST Jeux, 8 Rue d'Alger, 06000 NICE, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1321487"
+  },
+  "rph-1296179": {
+   "nom": "Samedi après midi 14h AP S15 EncreSombre",
+   "type": "LOCAL",
+   "debut": "2027-02-06T13:00:00.000Z",
+   "fin": "2027-02-06T17:00:00.000Z",
+   "lieu": "Yakajouer, 62 Rue de la République, 83170 BRIGNOLES, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1296179"
+  },
+  "rph-1321488": {
+   "nom": "Saturday Afternoon Into the Inkdark Prerelease (Sealed)",
+   "type": "LOCAL",
+   "debut": "2027-02-06T13:30:00.000Z",
+   "fin": "2027-02-06T16:30:00.000Z",
+   "lieu": "JSST Jeux, 8 Rue d'Alger, 06000 NICE, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1321488"
+  },
+  "rph-1319144": {
+   "nom": "Pack Rush 1 Chapitre 15 Entrez en EncreSombre - GoRetroGaming",
+   "type": "LOCAL",
+   "debut": "2027-02-12T18:00:00.000Z",
+   "fin": "2027-02-12T19:00:21.000Z",
+   "lieu": "GoRetroGaming, 2793 Chemin de Saint-Claude, 06600 ANTIBES, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1319144"
+  },
+  "rph-1319139": {
+   "nom": "Pack Rush 2 Chapitre 15 Entrez en EncreSombre - GoRetroGaming",
+   "type": "LOCAL",
+   "debut": "2027-02-12T18:30:00.000Z",
+   "fin": "2027-02-12T19:30:39.000Z",
+   "lieu": "GoRetroGaming, 2793 Chemin de Saint-Claude, 06600 ANTIBES, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1319139"
+  },
+  "manuel-dlc-milwaukee-2027": {
+   "nom": "DLC Milwaukee",
+   "type": "DLC",
+   "debut": "2027-02-19T08:00:00.000Z",
+   "fin": "2027-02-21T18:00:00.000Z",
+   "lieu": "Milwaukee",
+   "url": "https://www.disneylorcana.com/en-GB/play/lorcana-challenge",
+   "evenement": "1584302731701788732"
+  },
+  "rph-1321519": {
+   "nom": "Saturday Morning Weekly Play (Constructed)",
+   "type": "LOCAL",
+   "debut": "2027-02-20T09:15:00.000Z",
+   "fin": "2027-02-20T12:15:00.000Z",
+   "lieu": "JSST Jeux, 8 Rue d'Alger, 06000 NICE, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1321519"
+  },
+  "rph-1257868": {
+   "nom": "Disney Lorcana TCG Challenge Singapore 2027 - Main Event",
+   "type": "DLC",
+   "debut": "2027-02-27T01:00:00.000Z",
+   "fin": "2027-02-27T21:00:00.000Z",
+   "lieu": "Saka Saka, 1 Expo Dr, Singapore 486150",
+   "url": "https://tcg.ravensburgerplay.com/events/1257868",
+   "evenement": "1584302770012422284"
+  },
+  "manuel-dlc-turin-2027": {
+   "nom": "DLC Turin",
+   "type": "DLC",
+   "debut": "2027-03-05T08:00:00.000Z",
+   "fin": "2027-03-07T18:00:00.000Z",
+   "lieu": "Turin",
+   "url": "https://www.disneylorcana.com/en-GB/play/lorcana-challenge",
+   "evenement": "1584302820406857749"
+  },
+  "rph-979982": {
+   "nom": "Wichita GEEKSPHERE $5k CCQ",
+   "type": "CCQ",
+   "debut": "2027-03-13T16:00:00.000Z",
+   "fin": "2027-03-14T05:20:00.000Z",
+   "lieu": "Geeksphere, 4900 N Woodlawn Blvd, Bel Aire, KS 67220, USA",
+   "url": "https://tcg.ravensburgerplay.com/events/979982",
+   "evenement": "1584302870914662400"
+  },
+  "rph-992846": {
+   "nom": "Disney Lorcana: Season of Villainy - Challenge Championship Qualifier CCQ - Core",
+   "type": "CCQ",
+   "debut": "2027-03-20T08:00:00.000Z",
+   "fin": "2027-03-21T19:00:20.000Z",
+   "lieu": "DuBischDra - Board Game Café, Kalkbreitestrasse, Zürich, Switzerland",
+   "url": "https://tcg.ravensburgerplay.com/events/992846",
+   "evenement": "1584302921116422214"
+  },
+  "rph-1293504": {
+   "nom": "InkFest | 1st Edition - CCQ",
+   "type": "CCQ",
+   "debut": "2027-03-20T08:30:00.000Z",
+   "fin": "2027-03-20T23:10:00.000Z",
+   "lieu": "Sod Games Bois-de-Villers, Rue du Charniat 32, 6042 Charleroi, Belgium",
+   "url": "https://tcg.ravensburgerplay.com/events/1293504",
+   "evenement": "1584302971104010354"
+  },
+  "rph-993539": {
+   "nom": "Glimmer Showdown - Season of Villainy - CCQ",
+   "type": "CCQ",
+   "debut": "2027-04-04T06:30:00.000Z",
+   "fin": "2027-04-04T22:30:00.000Z",
+   "lieu": "Games & Greetings, Markt 6, 5531 BA Bladel, Netherlands",
+   "url": "https://tcg.ravensburgerplay.com/events/993539",
+   "evenement": "1584303025353400492"
+  },
+  "manuel-dlc-las-vegas-2027": {
+   "nom": "DLC Las Vegas",
+   "type": "DLC",
+   "debut": "2027-04-09T08:00:00.000Z",
+   "fin": "2027-04-11T18:00:00.000Z",
+   "lieu": "Las Vegas",
+   "url": "https://www.disneylorcana.com/en-GB/play/lorcana-challenge",
+   "evenement": "1584303072237068442"
+  },
+  "manuel-dlc-lyon-2027": {
+   "nom": "DLC Lyon",
+   "type": "DLC",
+   "debut": "2027-05-07T08:00:00.000Z",
+   "fin": "2027-05-09T18:00:00.000Z",
+   "lieu": "Lyon",
+   "url": "https://www.fanfinity.gg/event/disney-lorcana-challenge-26-27-season-of-villainy-lyon/",
+   "evenement": "1584303122329903254"
+  },
+  "manuel-dlc-utrecht-2027": {
+   "nom": "DLC Utrecht",
+   "type": "DLC",
+   "debut": "2027-05-28T08:00:00.000Z",
+   "fin": "2027-05-30T18:00:00.000Z",
+   "lieu": "Utrecht",
+   "url": "https://www.disneylorcana.com/en-GB/play/lorcana-challenge",
+   "evenement": "1584303172321550448"
+  },
+  "manuel-dlc-portland-2027": {
+   "nom": "DLC Portland",
+   "type": "DLC",
+   "debut": "2027-06-18T08:00:00.000Z",
+   "fin": "2027-06-20T18:00:00.000Z",
+   "lieu": "Portland",
+   "url": "https://www.disneylorcana.com/en-GB/play/lorcana-challenge",
+   "evenement": "1584303223127146636"
+  },
+  "manuel-dlc-toronto-2027": {
+   "nom": "DLC Toronto",
+   "type": "DLC",
+   "debut": "2027-07-16T08:00:00.000Z",
+   "fin": "2027-07-18T18:00:00.000Z",
+   "lieu": "Toronto",
+   "url": "https://www.disneylorcana.com/en-GB/play/lorcana-challenge",
+   "evenement": "1584303273945333851"
+  },
+  "manuel-dlc-dusseldorf-2027": {
+   "nom": "DLC Düsseldorf",
+   "type": "DLC",
+   "debut": "2027-07-23T08:00:00.000Z",
+   "fin": "2027-07-25T18:00:00.000Z",
+   "lieu": "Düsseldorf",
+   "url": "https://www.disneylorcana.com/en-GB/play/lorcana-challenge",
+   "evenement": "1584303323614552194"
+  }
  }
 }
