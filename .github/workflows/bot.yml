@@ -1,0 +1,42 @@
+name: Bot Lorcanion
+
+on:
+  schedule:
+    - cron: "7,37 * * * *" # toutes les 30 minutes
+  workflow_dispatch:
+    inputs:
+      essai:
+        description: "Mode essai (n'envoie rien sur Discord)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bot-lorcanion
+
+jobs:
+  passage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Lancer le bot
+        run: node src/index.mjs ${{ inputs.essai && '--essai' || '' }}
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - name: Enregistrer l'état
+        if: always()
+        run: |
+          git add donnees
+          git diff --cached --quiet && exit 0
+          git config user.name "bot-lorcanion"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Mise à jour des données"
+          git pull --rebase
+          git push
