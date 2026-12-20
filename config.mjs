@@ -6,9 +6,9 @@
 export default {
   discord: {
     // Mode développeur Discord activé, puis clic droit > Copier l'identifiant
-    serveur: "REMPLACE_MOI",
-    salonVideos: "REMPLACE_MOI",
-    salonTournois: "REMPLACE_MOI",
+    serveur: "1464902764298764400",
+    salonVideos: "1464905669688823992",
+    salonTournois: "1464909851246461132",
     // Facultatif : identifiant d'un rôle à mentionner ("" = aucune mention)
     roleVideos: "",
     roleTournois: "", // tournois du coin
