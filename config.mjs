@@ -18,18 +18,21 @@ export default {
   youtube: {
     // Formats acceptés : "@pseudo", lien de la chaîne avec @, ou identifiant "UC..."
     chaines: [
-      // "@exemple",
-      // "https://www.youtube.com/@autre-exemple",
+      "https://www.youtube.com/@BobaFettLorcana",
+      "https://www.youtube.com/@TchitchaTCG",
+      "https://www.youtube.com/@ZanSyedYT",
+      "https://www.youtube.com/@gaetan_call",
+      "https://www.youtube.com/@24kLorcana",
+      "https://www.youtube.com/@DanArnoldLorcana",
     ],
     inclureShorts: false,
   },
 
   tournois: {
-    // Centre de la recherche. Sur Google Maps : appui long sur ta ville pour
-    // obtenir les deux nombres. Ici : Paris, À REMPLACER.
-    latitude: 48.8566,
-    longitude: 2.3522,
-    rayonKm: 50,
+    // Centre de la recherche : Antibes (06)
+    latitude: 43.5808,
+    longitude: 7.1251,
+    rayonKm: 100,
 
     // Jusqu'à combien de jours à l'avance chercher
     joursAVenir: 365,
