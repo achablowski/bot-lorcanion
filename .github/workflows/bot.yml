@@ -5,10 +5,11 @@ on:
     - cron: "7,37 * * * *" # toutes les 30 minutes
   workflow_dispatch:
     inputs:
-      essai:
-        description: "Mode essai (n'envoie rien sur Discord)"
-        type: boolean
-        default: true
+      mode:
+        description: "essai = n'envoie rien ; nettoyage = efface les annonces de tournois du bot puis repart à zéro"
+        type: choice
+        options: [essai, normal, nettoyage]
+        default: essai
 
 permissions:
   contents: write
@@ -28,7 +29,7 @@ jobs:
         with:
           node-version: 24
       - name: Lancer le bot
-        run: node src/index.mjs ${{ inputs.essai && '--essai' || '' }}
+        run: node src/index.mjs --${{ inputs.mode || 'normal' }}
         env:
           DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
