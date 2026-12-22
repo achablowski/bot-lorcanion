@@ -29,6 +29,17 @@ DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 12\n
 URL:https://tcg.ravensburgerplay.com/events/1236512
 END:VEVENT
 BEGIN:VEVENT
+UID:rph-1335878@bot-lorcanion
+DTSTAMP:20261225T190000Z
+DTSTART:20261225T190000Z
+DTEND:20261225T230000Z
+SUMMARY:Lorcana Weekly Play @ TCG Sphère
+LOCATION:TCG Sphere\, 2 Rte de Nice\, 06650 OPIO\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 12\n
+ Distance : 15 km\nhttps://tcg.ravensburgerplay.com/events/1335878
+URL:https://tcg.ravensburgerplay.com/events/1335878
+END:VEVENT
+BEGIN:VEVENT
 UID:rph-931944@bot-lorcanion
 DTSTAMP:20261226T090000Z
 DTSTART:20261226T090000Z
@@ -38,6 +49,17 @@ LOCATION:JSST Jeux\, 8 Rue d'Alger\, 06000 NICE\, FRANCE
 DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 24\n
  Distance : 18 km\nhttps://tcg.ravensburgerplay.com/events/931944
 URL:https://tcg.ravensburgerplay.com/events/931944
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1335879@bot-lorcanion
+DTSTAMP:20270101T190000Z
+DTSTART:20270101T190000Z
+DTEND:20270101T230000Z
+SUMMARY:Lorcana Weekly Play @ TCG Sphère
+LOCATION:TCG Sphere\, 2 Rte de Nice\, 06650 OPIO\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 12\n
+ Distance : 15 km\nhttps://tcg.ravensburgerplay.com/events/1335879
+URL:https://tcg.ravensburgerplay.com/events/1335879
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1326983@bot-lorcanion
@@ -73,6 +95,17 @@ LOCATION:GoRetroGaming\, 2793 Chemin de Saint-Claude\, 06600 ANTIBES\, FR
 DESCRIPTION:Format : Core Constructed\nPlaces : 16\nDistance : 4 km\nhttp
  s://tcg.ravensburgerplay.com/events/1321607
 URL:https://tcg.ravensburgerplay.com/events/1321607
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1335880@bot-lorcanion
+DTSTAMP:20270108T190000Z
+DTSTART:20270108T190000Z
+DTEND:20270108T230000Z
+SUMMARY:Lorcana Weekly Play @ TCG Sphère
+LOCATION:TCG Sphere\, 2 Rte de Nice\, 06650 OPIO\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 12\n
+ Distance : 15 km\nhttps://tcg.ravensburgerplay.com/events/1335880
+URL:https://tcg.ravensburgerplay.com/events/1335880
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1262783@bot-lorcanion
@@ -120,6 +153,17 @@ LOCATION:GoRetroGaming\, 2793 Chemin de Saint-Claude\, 06600 ANTIBES\, FR
 DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 16\n
  Distance : 4 km\nhttps://tcg.ravensburgerplay.com/events/1321626
 URL:https://tcg.ravensburgerplay.com/events/1321626
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1335881@bot-lorcanion
+DTSTAMP:20270115T190000Z
+DTSTART:20270115T190000Z
+DTEND:20270115T230000Z
+SUMMARY:Lorcana Weekly Play @ TCG Sphère
+LOCATION:TCG Sphere\, 2 Rte de Nice\, 06650 OPIO\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 12\n
+ Distance : 15 km\nhttps://tcg.ravensburgerplay.com/events/1335881
+URL:https://tcg.ravensburgerplay.com/events/1335881
 END:VEVENT
 BEGIN:VEVENT
 UID:manuel-ccq-wakefield-2027@bot-lorcanion
@@ -189,6 +233,17 @@ DESCRIPTION:Format : Core Constructed\nPlaces : 16\nDistance : 4 km\nhttp
 URL:https://tcg.ravensburgerplay.com/events/1321621
 END:VEVENT
 BEGIN:VEVENT
+UID:rph-1335882@bot-lorcanion
+DTSTAMP:20270122T190000Z
+DTSTART:20270122T190000Z
+DTEND:20270122T230000Z
+SUMMARY:Lorcana Weekly Play @ TCG Sphère
+LOCATION:TCG Sphere\, 2 Rte de Nice\, 06650 OPIO\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 12\n
+ Distance : 15 km\nhttps://tcg.ravensburgerplay.com/events/1335882
+URL:https://tcg.ravensburgerplay.com/events/1335882
+END:VEVENT
+BEGIN:VEVENT
 UID:rph-1015508@bot-lorcanion
 DTSTAMP:20270123T093000Z
 DTSTART:20270123T093000Z
@@ -213,6 +268,17 @@ DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 16\n
 URL:https://tcg.ravensburgerplay.com/events/1321627
 END:VEVENT
 BEGIN:VEVENT
+UID:rph-1335883@bot-lorcanion
+DTSTAMP:20270129T190000Z
+DTSTART:20270129T190000Z
+DTEND:20270129T230000Z
+SUMMARY:Lorcana Weekly Play @ TCG Sphère
+LOCATION:TCG Sphere\, 2 Rte de Nice\, 06650 OPIO\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 12\n
+ Distance : 15 km\nhttps://tcg.ravensburgerplay.com/events/1335883
+URL:https://tcg.ravensburgerplay.com/events/1335883
+END:VEVENT
+BEGIN:VEVENT
 UID:rph-1319135@bot-lorcanion
 DTSTAMP:20270205T170000Z
 DTSTART:20270205T170000Z
@@ -224,6 +290,17 @@ LOCATION:GoRetroGaming\, 2793 Chemin de Saint-Claude\, 06600 ANTIBES\, FR
 DESCRIPTION:Format : Sealed\nInscription : 38 EUR\nPlaces : 24\nDistance 
  : 4 km\nhttps://tcg.ravensburgerplay.com/events/1319135
 URL:https://tcg.ravensburgerplay.com/events/1319135
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1335884@bot-lorcanion
+DTSTAMP:20270205T190000Z
+DTSTART:20270205T190000Z
+DTEND:20270205T230000Z
+SUMMARY:Lorcana Weekly Play @ TCG Sphère
+LOCATION:TCG Sphere\, 2 Rte de Nice\, 06650 OPIO\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 12\n
+ Distance : 15 km\nhttps://tcg.ravensburgerplay.com/events/1335884
+URL:https://tcg.ravensburgerplay.com/events/1335884
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1302355@bot-lorcanion
@@ -303,6 +380,17 @@ LOCATION:GoRetroGaming\, 2793 Chemin de Saint-Claude\, 06600 ANTIBES\, FR
 DESCRIPTION:Format : Pack Rush\nInscription : 13 EUR\nPlaces : 4\nDistanc
  e : 4 km\nhttps://tcg.ravensburgerplay.com/events/1319139
 URL:https://tcg.ravensburgerplay.com/events/1319139
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1335885@bot-lorcanion
+DTSTAMP:20270212T190000Z
+DTSTART:20270212T190000Z
+DTEND:20270212T230000Z
+SUMMARY:Lorcana Weekly Play @ TCG Sphère
+LOCATION:TCG Sphere\, 2 Rte de Nice\, 06650 OPIO\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 12\n
+ Distance : 15 km\nhttps://tcg.ravensburgerplay.com/events/1335885
+URL:https://tcg.ravensburgerplay.com/events/1335885
 END:VEVENT
 BEGIN:VEVENT
 UID:manuel-dlc-milwaukee-2027@bot-lorcanion
