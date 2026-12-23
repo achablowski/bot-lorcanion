@@ -6,18 +6,6 @@ X-WR-CALNAME:Tournois Lorcana
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:rph-1326981@bot-lorcanion
-DTSTAMP:20261223T183000Z
-DTSTART:20261223T183000Z
-DTEND:20261223T220000Z
-SUMMARY:LORCANA - Free Play de Mandelieu
-LOCATION:Le Petit Joueur Mandelieu\, 225 Av. de Saint-Exupéry\, 06210 MA
- NDELIEU-LA-NAPOULE\, FRANCE
-DESCRIPTION:Format : Core Constructed\nPlaces : 8\nDistance : 14 km\nhttp
- s://tcg.ravensburgerplay.com/events/1326981
-URL:https://tcg.ravensburgerplay.com/events/1326981
-END:VEVENT
-BEGIN:VEVENT
 UID:rph-1236512@bot-lorcanion
 DTSTAMP:20261225T180000Z
 DTSTART:20261225T180000Z
@@ -440,9 +428,9 @@ DTSTAMP:20270313T160000Z
 DTSTART:20270313T160000Z
 DTEND:20270314T052000Z
 SUMMARY:Wichita GEEKSPHERE $5k CCQ
-LOCATION:Geeksphere\, 4900 N Woodlawn Blvd\, Bel Aire\, KS 67220\, USA
+LOCATION:Geeksphere\, 1601 W 51st St N\, Wichita\, KS 67204\, USA
 DESCRIPTION:Format : Core Constructed\nInscription : 75 USD\nPlaces : 224
- \nDistance : 8200 km\nhttps://tcg.ravensburgerplay.com/events/979982
+ \nDistance : 8206 km\nhttps://tcg.ravensburgerplay.com/events/979982
 URL:https://tcg.ravensburgerplay.com/events/979982
 END:VEVENT
 BEGIN:VEVENT

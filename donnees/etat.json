@@ -78,7 +78,8 @@
     "gMA625uUcvo",
     "7Mdfderq_Ls",
     "_ojvOuL2-X8",
-    "8DglhC-vDxM"
+    "8DglhC-vDxM",
+    "OyOAOFPl3JU"
    ],
    "depuis": "2026-12-20T18:21:34.982Z"
   },
@@ -136,7 +137,8 @@
     "BWLiASTa2NQ",
     "MojpEogHmMk",
     "gOuFheVXAAk",
-    "xe4bqRscP4k"
+    "xe4bqRscP4k",
+    "JodUDkwvLQo"
    ],
    "depuis": "2026-12-20T18:21:35.628Z"
   },
@@ -169,15 +171,6 @@
   }
  },
  "tournois": {
-  "rph-1326981": {
-   "nom": "LORCANA - Free Play de Mandelieu",
-   "type": "LOCAL",
-   "debut": "2026-12-23T18:30:00.000Z",
-   "fin": "2026-12-23T22:00:00.000Z",
-   "lieu": "Le Petit Joueur Mandelieu, 225 Av. de Saint-Exupéry, 06210 MANDELIEU-LA-NAPOULE, FRANCE",
-   "url": "https://tcg.ravensburgerplay.com/events/1326981",
-   "evenement": "1584310371454423071"
-  },
   "rph-1236512": {
    "nom": "Lorcana Weekly Play @ TCG Sphere",
    "type": "LOCAL",
@@ -310,7 +303,8 @@
    "debut": "2027-01-22T18:30:00.000Z",
    "fin": "2027-01-22T22:00:00.000Z",
    "lieu": "GoRetroGaming, 2793 Chemin de Saint-Claude, 06600 ANTIBES, FRANCE",
-   "url": "https://tcg.ravensburgerplay.com/events/1321621"
+   "url": "https://tcg.ravensburgerplay.com/events/1321621",
+   "evenement": "1585395104862969956"
   },
   "rph-1015508": {
    "nom": "CCQ",
@@ -433,7 +427,7 @@
    "type": "CCQ",
    "debut": "2027-03-13T16:00:00.000Z",
    "fin": "2027-03-14T05:20:00.000Z",
-   "lieu": "Geeksphere, 4900 N Woodlawn Blvd, Bel Aire, KS 67220, USA",
+   "lieu": "Geeksphere, 1601 W 51st St N, Wichita, KS 67204, USA",
    "url": "https://tcg.ravensburgerplay.com/events/979982",
    "evenement": "1584309867978428617"
   },
@@ -560,7 +554,8 @@
    "debut": "2027-01-22T19:00:00.000Z",
    "fin": "2027-01-22T23:00:00.000Z",
    "lieu": "TCG Sphere, 2 Rte de Nice, 06650 OPIO, FRANCE",
-   "url": "https://tcg.ravensburgerplay.com/events/1335882"
+   "url": "https://tcg.ravensburgerplay.com/events/1335882",
+   "evenement": "1585395109246275624"
   },
   "rph-1335883": {
    "nom": "Lorcana Weekly Play @ TCG Sphère",
