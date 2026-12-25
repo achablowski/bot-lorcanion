@@ -391,6 +391,17 @@ DESCRIPTION:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
 URL:https://www.disneylorcana.com/en-GB/play/lorcana-challenge
 END:VEVENT
 BEGIN:VEVENT
+UID:rph-1340341@bot-lorcanion
+DTSTAMP:20270219T190000Z
+DTSTART:20270219T190000Z
+DTEND:20270219T230000Z
+SUMMARY:Lorcana Weekly Play @ TCG Sphère
+LOCATION:TCG Sphere\, 2 Rte de Nice\, 06650 OPIO\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 12\n
+ Distance : 15 km\nhttps://tcg.ravensburgerplay.com/events/1340341
+URL:https://tcg.ravensburgerplay.com/events/1340341
+END:VEVENT
+BEGIN:VEVENT
 UID:rph-1321519@bot-lorcanion
 DTSTAMP:20270220T091500Z
 DTSTART:20270220T091500Z

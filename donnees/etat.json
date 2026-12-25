@@ -581,6 +581,14 @@
    "fin": "2027-02-12T23:00:00.000Z",
    "lieu": "TCG Sphere, 2 Rte de Nice, 06650 OPIO, FRANCE",
    "url": "https://tcg.ravensburgerplay.com/events/1335885"
+  },
+  "rph-1340341": {
+   "nom": "Lorcana Weekly Play @ TCG Sphère",
+   "type": "LOCAL",
+   "debut": "2027-02-19T19:00:00.000Z",
+   "fin": "2027-02-19T23:00:00.000Z",
+   "lieu": "TCG Sphere, 2 Rte de Nice, 06650 OPIO, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1340341"
   }
  }
 }
