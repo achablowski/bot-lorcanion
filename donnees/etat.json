@@ -172,15 +172,6 @@
   }
  },
  "tournois": {
-  "rph-1236512": {
-   "nom": "Lorcana Weekly Play @ TCG Sphere",
-   "type": "LOCAL",
-   "debut": "2026-12-25T18:00:00.000Z",
-   "fin": "2026-12-25T22:00:00.000Z",
-   "lieu": "TCG Sphere, 2 Rte de Nice, 06650 OPIO, FRANCE",
-   "url": "https://tcg.ravensburgerplay.com/events/1236512",
-   "evenement": "1584310421723021423"
-  },
   "rph-931944": {
    "nom": "Saturday Morning Weekly Play (Constructed)",
    "type": "LOCAL",
@@ -512,15 +503,6 @@
    "lieu": "Düsseldorf",
    "url": "https://www.disneylorcana.com/en-GB/play/lorcana-challenge",
    "evenement": "1584310320976109608"
-  },
-  "rph-1335878": {
-   "nom": "Lorcana Weekly Play @ TCG Sphère",
-   "type": "LOCAL",
-   "debut": "2026-12-25T19:00:00.000Z",
-   "fin": "2026-12-25T23:00:00.000Z",
-   "lieu": "TCG Sphere, 2 Rte de Nice, 06650 OPIO, FRANCE",
-   "url": "https://tcg.ravensburgerplay.com/events/1335878",
-   "evenement": "1584941551971340390"
   },
   "rph-1335879": {
    "nom": "Lorcana Weekly Play @ TCG Sphère",
