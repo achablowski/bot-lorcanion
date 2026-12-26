@@ -6,17 +6,6 @@ X-WR-CALNAME:Tournois Lorcana
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:rph-931944@bot-lorcanion
-DTSTAMP:20261226T090000Z
-DTSTART:20261226T090000Z
-DTEND:20261226T140000Z
-SUMMARY:Saturday Morning Weekly Play (Constructed)
-LOCATION:JSST Jeux\, 8 Rue d'Alger\, 06000 NICE\, FRANCE
-DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 24\n
- Distance : 18 km\nhttps://tcg.ravensburgerplay.com/events/931944
-URL:https://tcg.ravensburgerplay.com/events/931944
-END:VEVENT
-BEGIN:VEVENT
 UID:rph-1335879@bot-lorcanion
 DTSTAMP:20270101T190000Z
 DTSTART:20270101T190000Z
@@ -26,6 +15,17 @@ LOCATION:TCG Sphere\, 2 Rte de Nice\, 06650 OPIO\, FRANCE
 DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 12\n
  Distance : 15 km\nhttps://tcg.ravensburgerplay.com/events/1335879
 URL:https://tcg.ravensburgerplay.com/events/1335879
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1321422@bot-lorcanion
+DTSTAMP:20270102T091500Z
+DTSTART:20270102T091500Z
+DTEND:20270102T191500Z
+SUMMARY:Saturday Morning Hyperia City Set Championship
+LOCATION:JSST Jeux\, 8 Rue d'Alger\, 06000 NICE\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 15 EUR\nPlaces : 24\
+ nDistance : 18 km\nhttps://tcg.ravensburgerplay.com/events/1321422
+URL:https://tcg.ravensburgerplay.com/events/1321422
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1326983@bot-lorcanion
@@ -142,15 +142,15 @@ DESCRIPTION:https://lrevents.uk/pages/ccq-wakefield-2027
 URL:https://lrevents.uk/pages/ccq-wakefield-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:rph-1321422@bot-lorcanion
-DTSTAMP:20270116T091500Z
-DTSTART:20270116T091500Z
-DTEND:20270116T171500Z
-SUMMARY:Saturday Morning Hyperia City Set Championship
-LOCATION:JSST Jeux\, 8 Rue d'Alger\, 06000 NICE\, FRANCE
-DESCRIPTION:Format : Core Constructed\nInscription : 15 EUR\nPlaces : 16\
- nDistance : 18 km\nhttps://tcg.ravensburgerplay.com/events/1321422
-URL:https://tcg.ravensburgerplay.com/events/1321422
+UID:rph-1342574@bot-lorcanion
+DTSTAMP:20270116T090000Z
+DTSTART:20270116T090000Z
+DTEND:20270116T130000Z
+SUMMARY:Tournoi Construit - Samedi 16 Janvier
+LOCATION:Planete Jeux TCG\, 33 Bd Raimbaldi\, 06000 Nice\, France
+DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 16\n
+ Distance : 18 km\nhttps://tcg.ravensburgerplay.com/events/1342574
+URL:https://tcg.ravensburgerplay.com/events/1342574
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1323466@bot-lorcanion
@@ -222,6 +222,17 @@ DESCRIPTION:Format : Core Constructed\nPlaces : 64\nDistance : 470 km\nht
 URL:https://tcg.ravensburgerplay.com/events/1015508
 END:VEVENT
 BEGIN:VEVENT
+UID:rph-1342573@bot-lorcanion
+DTSTAMP:20270124T090000Z
+DTSTART:20270124T090000Z
+DTEND:20270124T210000Z
+SUMMARY:Championnat de Set "Hyperia City" - Dimanche 24 Janvier
+LOCATION:Planete Jeux TCG\, 33 Bd Raimbaldi\, 06000 Nice\, France
+DESCRIPTION:Format : Core Constructed\nInscription : 20 EUR\nPlaces : 40\
+ nDistance : 18 km\nhttps://tcg.ravensburgerplay.com/events/1342573
+URL:https://tcg.ravensburgerplay.com/events/1342573
+END:VEVENT
+BEGIN:VEVENT
 UID:rph-1321627@bot-lorcanion
 DTSTAMP:20270129T183000Z
 DTSTART:20270129T183000Z
@@ -243,6 +254,17 @@ LOCATION:TCG Sphere\, 2 Rte de Nice\, 06650 OPIO\, FRANCE
 DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 12\n
  Distance : 15 km\nhttps://tcg.ravensburgerplay.com/events/1335883
 URL:https://tcg.ravensburgerplay.com/events/1335883
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1342575@bot-lorcanion
+DTSTAMP:20270130T090000Z
+DTSTART:20270130T090000Z
+DTEND:20270130T130000Z
+SUMMARY:Tournoi Construit - Samedi 30 Janvier
+LOCATION:Planete Jeux TCG\, 33 Bd Raimbaldi\, 06000 Nice\, France
+DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 16\n
+ Distance : 18 km\nhttps://tcg.ravensburgerplay.com/events/1342575
+URL:https://tcg.ravensburgerplay.com/events/1342575
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1319135@bot-lorcanion

@@ -173,15 +173,6 @@
   }
  },
  "tournois": {
-  "rph-931944": {
-   "nom": "Saturday Morning Weekly Play (Constructed)",
-   "type": "LOCAL",
-   "debut": "2026-12-26T09:00:00.000Z",
-   "fin": "2026-12-26T14:00:00.000Z",
-   "lieu": "JSST Jeux, 8 Rue d'Alger, 06000 NICE, FRANCE",
-   "url": "https://tcg.ravensburgerplay.com/events/931944",
-   "evenement": "1584310471811399792"
-  },
   "rph-1326983": {
    "nom": "LORCANA - Tournoi construit",
    "type": "LOCAL",
@@ -257,8 +248,8 @@
   "rph-1321422": {
    "nom": "Saturday Morning Hyperia City Set Championship",
    "type": "LOCAL",
-   "debut": "2027-01-16T09:15:00.000Z",
-   "fin": "2027-01-16T17:15:00.000Z",
+   "debut": "2027-01-02T09:15:00.000Z",
+   "fin": "2027-01-02T19:15:00.000Z",
    "lieu": "JSST Jeux, 8 Rue d'Alger, 06000 NICE, FRANCE",
    "url": "https://tcg.ravensburgerplay.com/events/1321422",
    "evenement": "1584310824510693688"
@@ -572,6 +563,32 @@
    "fin": "2027-02-19T23:00:00.000Z",
    "lieu": "TCG Sphere, 2 Rte de Nice, 06650 OPIO, FRANCE",
    "url": "https://tcg.ravensburgerplay.com/events/1340341"
+  },
+  "rph-1342574": {
+   "nom": "Tournoi Construit - Samedi 16 Janvier",
+   "type": "LOCAL",
+   "debut": "2027-01-16T09:00:00.000Z",
+   "fin": "2027-01-16T13:00:00.000Z",
+   "lieu": "Planete Jeux TCG, 33 Bd Raimbaldi, 06000 Nice, France",
+   "url": "https://tcg.ravensburgerplay.com/events/1342574",
+   "evenement": "1586389507463446568"
+  },
+  "rph-1342573": {
+   "nom": "Championnat de Set \"Hyperia City\" - Dimanche 24 Janvier",
+   "type": "LOCAL",
+   "debut": "2027-01-24T09:00:00.000Z",
+   "fin": "2027-01-24T21:00:00.000Z",
+   "lieu": "Planete Jeux TCG, 33 Bd Raimbaldi, 06000 Nice, France",
+   "url": "https://tcg.ravensburgerplay.com/events/1342573",
+   "evenement": "1586389508147122261"
+  },
+  "rph-1342575": {
+   "nom": "Tournoi Construit - Samedi 30 Janvier",
+   "type": "LOCAL",
+   "debut": "2027-01-30T09:00:00.000Z",
+   "fin": "2027-01-30T13:00:00.000Z",
+   "lieu": "Planete Jeux TCG, 33 Bd Raimbaldi, 06000 Nice, France",
+   "url": "https://tcg.ravensburgerplay.com/events/1342575"
   }
  }
 }
