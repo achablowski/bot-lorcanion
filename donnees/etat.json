@@ -168,7 +168,8 @@
     "wUqLLOCEW90",
     "MbpvHkyJKgo",
     "xQtqETJnH3Y",
-    "AvX-wm6QOXA"
+    "AvX-wm6QOXA",
+    "EGYGzfDk0fw"
    ],
    "depuis": "2026-12-20T18:21:35.914Z"
   }
@@ -590,6 +591,77 @@
    "fin": "2027-01-30T13:00:00.000Z",
    "lieu": "Planete Jeux TCG, 33 Bd Raimbaldi, 06000 Nice, France",
    "url": "https://tcg.ravensburgerplay.com/events/1342575"
+  },
+  "rph-1345992": {
+   "nom": "LORCANA - Free Play",
+   "type": "LOCAL",
+   "debut": "2027-01-06T18:30:00.000Z",
+   "fin": "2027-01-06T22:00:00.000Z",
+   "lieu": "Le Petit Joueur Mandelieu, 225 Av. de Saint-Exupéry, 06210 MANDELIEU-LA-NAPOULE, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1345992",
+   "evenement": "1587293700466417674"
+  },
+  "rph-1345976": {
+   "nom": "Hyperia City Set Championship",
+   "type": "LOCAL",
+   "debut": "2027-01-09T09:00:00.000Z",
+   "fin": "2027-01-09T19:00:00.000Z",
+   "lieu": "Le Petit Joueur Mandelieu, 225 Av. de Saint-Exupéry, 06210 MANDELIEU-LA-NAPOULE, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1345976",
+   "evenement": "1587293701695082582"
+  },
+  "rph-1345994": {
+   "nom": "LORCANA - Free Play",
+   "type": "LOCAL",
+   "debut": "2027-01-13T18:30:00.000Z",
+   "fin": "2027-01-13T22:00:00.000Z",
+   "lieu": "Le Petit Joueur Mandelieu, 225 Av. de Saint-Exupéry, 06210 MANDELIEU-LA-NAPOULE, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1345994",
+   "evenement": "1587293703184318487"
+  },
+  "rph-1345990": {
+   "nom": "LORCANA - Free Play",
+   "type": "LOCAL",
+   "debut": "2027-01-16T18:30:00.000Z",
+   "fin": "2027-01-16T22:00:00.000Z",
+   "lieu": "Le Petit Joueur Mandelieu, 225 Av. de Saint-Exupéry, 06210 MANDELIEU-LA-NAPOULE, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1345990",
+   "evenement": "1587293708313821294"
+  },
+  "rph-1346000": {
+   "nom": "LORCANA - Free Play",
+   "type": "LOCAL",
+   "debut": "2027-01-20T18:30:00.000Z",
+   "fin": "2027-01-20T22:00:00.000Z",
+   "lieu": "Le Petit Joueur Mandelieu, 225 Av. de Saint-Exupéry, 06210 MANDELIEU-LA-NAPOULE, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1346000",
+   "evenement": "1587293709656133763"
+  },
+  "rph-1345996": {
+   "nom": "LORCANA - Tournoi construit",
+   "type": "LOCAL",
+   "debut": "2027-01-23T18:30:00.000Z",
+   "fin": "2027-01-23T22:30:00.000Z",
+   "lieu": "Le Petit Joueur Mandelieu, 225 Av. de Saint-Exupéry, 06210 MANDELIEU-LA-NAPOULE, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1345996",
+   "evenement": "1587293752500949193"
+  },
+  "rph-1346001": {
+   "nom": "LORCANA - Free Play",
+   "type": "LOCAL",
+   "debut": "2027-01-27T18:30:00.000Z",
+   "fin": "2027-01-27T22:00:00.000Z",
+   "lieu": "Le Petit Joueur Mandelieu, 225 Av. de Saint-Exupéry, 06210 MANDELIEU-LA-NAPOULE, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1346001",
+   "evenement": "1587293802882670732"
+  },
+  "rph-1346002": {
+   "nom": "LORCANA - Free Play",
+   "type": "LOCAL",
+   "debut": "2027-01-30T18:30:00.000Z",
+   "fin": "2027-01-30T22:00:00.000Z",
+   "lieu": "Le Petit Joueur Mandelieu, 225 Av. de Saint-Exupéry, 06210 MANDELIEU-LA-NAPOULE, FRANCE",
+   "url": "https://tcg.ravensburgerplay.com/events/1346002"
   }
  }
 }

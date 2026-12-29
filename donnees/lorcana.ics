@@ -40,6 +40,18 @@ DESCRIPTION:Format : Core Constructed\nPlaces : 16\nDistance : 14 km\nhtt
 URL:https://tcg.ravensburgerplay.com/events/1326983
 END:VEVENT
 BEGIN:VEVENT
+UID:rph-1345992@bot-lorcanion
+DTSTAMP:20270106T183000Z
+DTSTART:20270106T183000Z
+DTEND:20270106T220000Z
+SUMMARY:LORCANA - Free Play
+LOCATION:Le Petit Joueur Mandelieu\, 225 Av. de Saint-Exupéry\, 06210 MA
+ NDELIEU-LA-NAPOULE\, FRANCE
+DESCRIPTION:Format : Core Constructed\nPlaces : 16\nDistance : 14 km\nhtt
+ ps://tcg.ravensburgerplay.com/events/1345992
+URL:https://tcg.ravensburgerplay.com/events/1345992
+END:VEVENT
+BEGIN:VEVENT
 UID:rph-1300501@bot-lorcanion
 DTSTAMP:20270108T150000Z
 DTSTART:20270108T150000Z
@@ -85,6 +97,18 @@ DESCRIPTION:Format : Core Constructed\nInscription : 15 EUR\nPlaces : 15\
 URL:https://tcg.ravensburgerplay.com/events/1262783
 END:VEVENT
 BEGIN:VEVENT
+UID:rph-1345976@bot-lorcanion
+DTSTAMP:20270109T090000Z
+DTSTART:20270109T090000Z
+DTEND:20270109T190000Z
+SUMMARY:Hyperia City Set Championship
+LOCATION:Le Petit Joueur Mandelieu\, 225 Av. de Saint-Exupéry\, 06210 MA
+ NDELIEU-LA-NAPOULE\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 20 EUR\nPlaces : 32\
+ nDistance : 14 km\nhttps://tcg.ravensburgerplay.com/events/1345976
+URL:https://tcg.ravensburgerplay.com/events/1345976
+END:VEVENT
+BEGIN:VEVENT
 UID:rph-1265452@bot-lorcanion
 DTSTAMP:20270109T150000Z
 DTSTART:20270109T150000Z
@@ -107,6 +131,18 @@ LOCATION:GoRetroGaming\, 2793 Chemin de Saint-Claude\, 06600 ANTIBES\, FR
 DESCRIPTION:Format : Core Constructed\nInscription : 10 EUR\nPlaces : 32\
  nDistance : 4 km\nhttps://tcg.ravensburgerplay.com/events/1272756
 URL:https://tcg.ravensburgerplay.com/events/1272756
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1345994@bot-lorcanion
+DTSTAMP:20270113T183000Z
+DTSTART:20270113T183000Z
+DTEND:20270113T220000Z
+SUMMARY:LORCANA - Free Play
+LOCATION:Le Petit Joueur Mandelieu\, 225 Av. de Saint-Exupéry\, 06210 MA
+ NDELIEU-LA-NAPOULE\, FRANCE
+DESCRIPTION:Format : Core Constructed\nPlaces : 16\nDistance : 14 km\nhtt
+ ps://tcg.ravensburgerplay.com/events/1345994
+URL:https://tcg.ravensburgerplay.com/events/1345994
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1321626@bot-lorcanion
@@ -153,6 +189,18 @@ DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 16\n
 URL:https://tcg.ravensburgerplay.com/events/1342574
 END:VEVENT
 BEGIN:VEVENT
+UID:rph-1345990@bot-lorcanion
+DTSTAMP:20270116T183000Z
+DTSTART:20270116T183000Z
+DTEND:20270116T220000Z
+SUMMARY:LORCANA - Free Play
+LOCATION:Le Petit Joueur Mandelieu\, 225 Av. de Saint-Exupéry\, 06210 MA
+ NDELIEU-LA-NAPOULE\, FRANCE
+DESCRIPTION:Format : Core Constructed\nPlaces : 16\nDistance : 14 km\nhtt
+ ps://tcg.ravensburgerplay.com/events/1345990
+URL:https://tcg.ravensburgerplay.com/events/1345990
+END:VEVENT
+BEGIN:VEVENT
 UID:rph-1323466@bot-lorcanion
 DTSTAMP:20270116T193000Z
 DTSTART:20270116T193000Z
@@ -185,6 +233,18 @@ LOCATION:Yakajouer\, 62 Rue de la République\, 83170 BRIGNOLES\, FRANCE
 DESCRIPTION:Format : Core Constructed\nInscription : 25 EUR\nPlaces : 24\
  nDistance : 88 km\nhttps://tcg.ravensburgerplay.com/events/1225013
 URL:https://tcg.ravensburgerplay.com/events/1225013
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1346000@bot-lorcanion
+DTSTAMP:20270120T183000Z
+DTSTART:20270120T183000Z
+DTEND:20270120T220000Z
+SUMMARY:LORCANA - Free Play
+LOCATION:Le Petit Joueur Mandelieu\, 225 Av. de Saint-Exupéry\, 06210 MA
+ NDELIEU-LA-NAPOULE\, FRANCE
+DESCRIPTION:Format : Core Constructed\nPlaces : 16\nDistance : 14 km\nhtt
+ ps://tcg.ravensburgerplay.com/events/1346000
+URL:https://tcg.ravensburgerplay.com/events/1346000
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1321621@bot-lorcanion
@@ -222,6 +282,18 @@ DESCRIPTION:Format : Core Constructed\nPlaces : 64\nDistance : 470 km\nht
 URL:https://tcg.ravensburgerplay.com/events/1015508
 END:VEVENT
 BEGIN:VEVENT
+UID:rph-1345996@bot-lorcanion
+DTSTAMP:20270123T183000Z
+DTSTART:20270123T183000Z
+DTEND:20270123T223000Z
+SUMMARY:LORCANA - Tournoi construit
+LOCATION:Le Petit Joueur Mandelieu\, 225 Av. de Saint-Exupéry\, 06210 MA
+ NDELIEU-LA-NAPOULE\, FRANCE
+DESCRIPTION:Format : Core Constructed\nPlaces : 16\nDistance : 14 km\nhtt
+ ps://tcg.ravensburgerplay.com/events/1345996
+URL:https://tcg.ravensburgerplay.com/events/1345996
+END:VEVENT
+BEGIN:VEVENT
 UID:rph-1342573@bot-lorcanion
 DTSTAMP:20270124T090000Z
 DTSTART:20270124T090000Z
@@ -231,6 +303,18 @@ LOCATION:Planete Jeux TCG\, 33 Bd Raimbaldi\, 06000 Nice\, France
 DESCRIPTION:Format : Core Constructed\nInscription : 20 EUR\nPlaces : 40\
  nDistance : 18 km\nhttps://tcg.ravensburgerplay.com/events/1342573
 URL:https://tcg.ravensburgerplay.com/events/1342573
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1346001@bot-lorcanion
+DTSTAMP:20270127T183000Z
+DTSTART:20270127T183000Z
+DTEND:20270127T220000Z
+SUMMARY:LORCANA - Free Play
+LOCATION:Le Petit Joueur Mandelieu\, 225 Av. de Saint-Exupéry\, 06210 MA
+ NDELIEU-LA-NAPOULE\, FRANCE
+DESCRIPTION:Format : Core Constructed\nPlaces : 16\nDistance : 14 km\nhtt
+ ps://tcg.ravensburgerplay.com/events/1346001
+URL:https://tcg.ravensburgerplay.com/events/1346001
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1321627@bot-lorcanion
@@ -265,6 +349,18 @@ LOCATION:Planete Jeux TCG\, 33 Bd Raimbaldi\, 06000 Nice\, France
 DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 16\n
  Distance : 18 km\nhttps://tcg.ravensburgerplay.com/events/1342575
 URL:https://tcg.ravensburgerplay.com/events/1342575
+END:VEVENT
+BEGIN:VEVENT
+UID:rph-1346002@bot-lorcanion
+DTSTAMP:20270130T183000Z
+DTSTART:20270130T183000Z
+DTEND:20270130T220000Z
+SUMMARY:LORCANA - Free Play
+LOCATION:Le Petit Joueur Mandelieu\, 225 Av. de Saint-Exupéry\, 06210 MA
+ NDELIEU-LA-NAPOULE\, FRANCE
+DESCRIPTION:Format : Core Constructed\nPlaces : 16\nDistance : 14 km\nhtt
+ ps://tcg.ravensburgerplay.com/events/1346002
+URL:https://tcg.ravensburgerplay.com/events/1346002
 END:VEVENT
 BEGIN:VEVENT
 UID:rph-1319135@bot-lorcanion
