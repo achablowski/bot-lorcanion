@@ -598,7 +598,8 @@
    "debut": "2027-01-30T09:00:00.000Z",
    "fin": "2027-01-30T13:00:00.000Z",
    "lieu": "Planete Jeux TCG, 33 Bd Raimbaldi, 06000 Nice, France",
-   "url": "https://tcg.ravensburgerplay.com/events/1342575"
+   "url": "https://tcg.ravensburgerplay.com/events/1342575",
+   "evenement": "1588229443967647886"
   },
   "rph-1345992": {
    "nom": "LORCANA - Free Play",
