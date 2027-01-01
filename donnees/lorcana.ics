@@ -509,6 +509,17 @@ DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 8\nD
 URL:https://tcg.ravensburgerplay.com/events/1321519
 END:VEVENT
 BEGIN:VEVENT
+UID:rph-1352018@bot-lorcanion
+DTSTAMP:20270226T190000Z
+DTSTART:20270226T190000Z
+DTEND:20270226T230000Z
+SUMMARY:Lorcana Weekly Play @ TCG Sphère
+LOCATION:TCG Sphere\, 2 Rte de Nice\, 06650 OPIO\, FRANCE
+DESCRIPTION:Format : Core Constructed\nInscription : 8 EUR\nPlaces : 12\n
+ Distance : 15 km\nhttps://tcg.ravensburgerplay.com/events/1352018
+URL:https://tcg.ravensburgerplay.com/events/1352018
+END:VEVENT
+BEGIN:VEVENT
 UID:rph-1257868@bot-lorcanion
 DTSTAMP:20270227T010000Z
 DTSTART:20270227T010000Z
