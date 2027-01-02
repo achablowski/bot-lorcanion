@@ -6,17 +6,6 @@ X-WR-CALNAME:Tournois Lorcana
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:rph-1321422@bot-lorcanion
-DTSTAMP:20270102T091500Z
-DTSTART:20270102T091500Z
-DTEND:20270102T191500Z
-SUMMARY:Saturday Morning Hyperia City Set Championship
-LOCATION:JSST Jeux\, 8 Rue d'Alger\, 06000 NICE\, FRANCE
-DESCRIPTION:Format : Core Constructed\nInscription : 15 EUR\nPlaces : 24\
- nDistance : 18 km\nhttps://tcg.ravensburgerplay.com/events/1321422
-URL:https://tcg.ravensburgerplay.com/events/1321422
-END:VEVENT
-BEGIN:VEVENT
 UID:rph-1326983@bot-lorcanion
 DTSTAMP:20270102T183000Z
 DTSTART:20270102T183000Z
