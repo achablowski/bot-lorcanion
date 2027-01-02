@@ -186,15 +186,6 @@
   }
  },
  "tournois": {
-  "rph-1326983": {
-   "nom": "LORCANA - Tournoi construit",
-   "type": "LOCAL",
-   "debut": "2027-01-02T18:30:00.000Z",
-   "fin": "2027-01-02T22:30:00.000Z",
-   "lieu": "Le Petit Joueur Mandelieu, 225 Av. de Saint-Exupéry, 06210 MANDELIEU-LA-NAPOULE, FRANCE",
-   "url": "https://tcg.ravensburgerplay.com/events/1326983",
-   "evenement": "1584310522168475660"
-  },
   "rph-1300501": {
    "nom": "Friday Afternoon Hyperia City Set Championship",
    "type": "LOCAL",
